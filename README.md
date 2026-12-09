@@ -12,6 +12,8 @@ Full-stack and mobile developer in Ulaanbaatar. I build products end to end: Flu
 | 📸 [**ghflex**](https://github.com/Sezos/ghflex) | Your whole GitHub in one terminal screenshot, including how much of it AI wrote. `npx ghflex` |
 | 🀄 **Endless Mahjong: Big Tiles** | Mahjong solitaire for players 55+: big tiles, no timer, every board solvable. [iOS](https://apps.apple.com/app/id6824193048) |
 | 🌱 **Grove Duel** | One-lane MOBA duels that last 5–8 minutes, against the AI. [iOS](https://apps.apple.com/app/id6814047617) |
+| 👑 [**Crown & Corset**](https://github.com/Sezos/crown-and-corset) | Historical costume rental with a recommender quiz and AI virtual try-on. React + Firebase. [Live demo](https://london-roots-rentals.vercel.app) |
+| ⌨️ [**BType**](https://github.com/Sezos/BType) | Mongolian typing practice in the browser. [Try it](https://sezos.github.io/BType/) |
 | 🛒 **E-commerce platform** | Vendure + Next.js store for a Mongolian health-store chain: QPay and BNPL payments, e-barimt tax receipts, courier and SMS integrations, a Claude-powered reports assistant |
 
 #### Stack
@@ -27,4 +29,4 @@ Full-stack and mobile developer in Ulaanbaatar. I build products end to end: Flu
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white)
 
-🌐 [badral.dev](https://badral.dev)
+🌐 [badral.dev](https://badral.dev) · 📄 [Résumé](https://sezos.github.io/resume/)
