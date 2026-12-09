@@ -10,7 +10,7 @@ Full-stack and mobile developer in Ulaanbaatar. I build products end to end: Flu
 |---|---|
 | 🎯 [**Darts Score**](https://github.com/Sezos/darts) | Darts scorekeeper: x01 and Cricket, checkout hints, skill ranks, friends by QR. Flutter + Firebase. [iOS](https://apps.apple.com/app/id6757249203) · [Android](https://play.google.com/store/apps/details?id=mn.badral.darts) |
 | 📸 [**ghflex**](https://github.com/Sezos/ghflex) | Your whole GitHub in one terminal screenshot, including how much of it AI wrote. `npx ghflex` |
-| 🀄 **Endless Mahjong: Big Tiles** | Mahjong solitaire for players 55+: big tiles, no timer, every board solvable. [iOS](https://apps.apple.com/app/id6824193048) |
+| 🀄 [**Endless Mahjong: Big Tiles**](https://github.com/Sezos/endless-mahjong) | Mahjong solitaire for players 55+: big tiles, no timer, every board solvable. Flutter. [iOS](https://apps.apple.com/app/id6824193048) · [Android](https://play.google.com/store/apps/details?id=dev.badral.endlessmahjong) |
 | 🌱 **Grove Duel** | One-lane MOBA duels that last 5–8 minutes, against the AI. [iOS](https://apps.apple.com/app/id6814047617) |
 | 👑 [**Crown & Corset**](https://github.com/Sezos/crown-and-corset) | Historical costume rental with a recommender quiz and AI virtual try-on. React + Firebase. [Live demo](https://london-roots-rentals.vercel.app) |
 | ⌨️ [**BType**](https://github.com/Sezos/BType) | Mongolian typing practice in the browser. [Try it](https://sezos.github.io/BType/) |
